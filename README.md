@@ -4,7 +4,7 @@ DAX (Data Analysis Expressions) for Eclipse Daanse: a model of DAX queries, a pa
 write them back, and an engine that answers them from an OLAP connection.
 
 | Module | What it holds |
-|---|---|
+| --- | --- |
 | `model.api` | The DAX query model: `DaxStatement` with its `DEFINE` clauses and `EVALUATE` statements, and the expressions. |
 | `model.record` | Records that implement the model, for code that builds a query itself. |
 | `parser.api` | `DaxParserProvider` and `DaxParser`: text to model. |
